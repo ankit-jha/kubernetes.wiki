@@ -9,3 +9,6 @@ Getting Help : kubectl get nodes --help
 **kubectl cluster-info** #Run on master to get cluster info
 
 **kubectl version** #Get Version of client and server (Only if logged in)
+
+**curl -LO https://storage.googleapis.com/kubernetes-release/release/v1.11.0/bin/linux/amd64/kubectl** #Install specific version of kubectl
+
