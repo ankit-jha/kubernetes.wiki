@@ -13,3 +13,5 @@ Getting Help : kubectl get nodes --help
 **curl -LO https://storage.googleapis.com/kubernetes-release/release/v1.11.0/bin/linux/amd64/kubectl** #Install specific version of kubectl
 
 **kubectl get pods -n kube-system** #List pods for namespace kube-system
+
+**kubectl config get-contexts** #Get contexts
