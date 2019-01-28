@@ -14,4 +14,7 @@ Getting Help : kubectl get nodes --help
 
 **kubectl get pods -n kube-system** #List pods for namespace kube-system
 
+
+[https://kubernetes.io/docs/reference/kubectl/cheatsheet/](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
+
 **kubectl config get-contexts** #Get contexts
