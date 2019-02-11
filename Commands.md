@@ -16,6 +16,8 @@ Getting Help : kubectl get nodes --help
 
 **kubectl get pods --all-namespaces** #List pods from all the namespaces
 
+**kubectl cp status.py  zen/jupyter:/home/** #Copy status.py from client m/c to home directory of jupyter pod running under zen namespace
+
 **kubectl get namespaces** #List all namespaces
 
 **kubectl config get-contexts** #Get contexts
