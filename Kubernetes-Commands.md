@@ -16,11 +16,15 @@ Getting Help : kubectl get nodes --help
 
 **kubectl get pods --all-namespaces** #List pods from all the namespaces
 
-`kubectl cp <file-spec-src> <file-spec-dest>`
+**kubectl cp <file-spec-src> <file-spec-dest>**
 
-`kubectl cp <some-namespace>/<some-pod>:/tmp/foo /tmp/bar`
+**kubectl cp <some-namespace>/<some-pod>:/tmp/foo /tmp/bar**
 
 **kubectl cp status.py  zen/jupyter:/home/** #Copy status.py from client m/c to home directory of jupyter pod running under zen namespace
+
+**kubectl logs <pod_id> -c <container_id> #For pods having multiple pods**
+
+**kubectl get logs <pod_id>**
 
 **kubectl get namespaces** #List all namespaces
 
