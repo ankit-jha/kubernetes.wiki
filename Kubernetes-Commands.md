@@ -26,6 +26,8 @@ Getting Help : kubectl get nodes --help
 
 **kubectl get logs <pod_id>**
 
+**kubectl -n kube-system describe cm logging-elk-filebeat-ds-config** Get Config map for a pod
+
 **kubectl get namespaces** #List all namespaces
 
 **kubectl config get-contexts** #Get contexts
