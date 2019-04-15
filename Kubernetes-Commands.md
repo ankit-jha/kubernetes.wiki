@@ -32,7 +32,7 @@ Getting Help : kubectl get nodes --help
 
 **kubectl config get-contexts** #Get contexts
 
-** kubectl config use-context minikube** #Use the context for the minikube cluster
+**kubectl config use-context minikube** #Use the context for the minikube cluster
 
 **kubectl config current-context** #Get current context
 
