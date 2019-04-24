@@ -36,6 +36,8 @@ Getting Help : kubectl get nodes --help
 
 **kubectl config current-context** #Get current context
 
+**kubectl config view** #View the kube config file
+
 [https://kubernetes.io/docs/reference/kubectl/cheatsheet/](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
 
 [https://k9ss.io/](https://k9ss.io/)
