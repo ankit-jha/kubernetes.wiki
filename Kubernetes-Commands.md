@@ -14,6 +14,8 @@ Getting Help : kubectl get nodes --help
 
 **kubectl get pods -n kube-system** #List pods for namespace kube-system
 
+**kubectl get pods -l environment=production,tier=frontend -n kube-system** #List pods having labels environment=production,tier=frontend for namespace kube-system
+
 **kubectl get pods --all-namespaces** #List pods from all the namespaces
 
 **kubectl cp <file-spec-src> <file-spec-dest>**
