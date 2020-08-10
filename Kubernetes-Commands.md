@@ -26,7 +26,7 @@ Getting Help : kubectl get nodes --help
 
 **kubectl logs <pod_id> -c <container_id> #For pods having multiple pods**
 
-**kubectl get logs <pod_id>**
+**kubectl logs <pod_id>**
 
 **kubectl -n kube-system describe cm logging-elk-filebeat-ds-config** Get Config map for a pod
 
