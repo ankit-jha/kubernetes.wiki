@@ -24,9 +24,11 @@ Getting Help : kubectl get nodes --help
 
 **kubectl cp status.py  zen/jupyter:/home/** #Copy status.py from client m/c to home directory of jupyter pod running under zen namespace
 
-**kubectl logs <pod_id> -c <container_id> #For pods having multiple pods**
+**kubectl logs <pod_id>** #Get logs for a pod
 
-**kubectl logs <pod_id>**
+**kubectl logs -f <pod_id>** #Tail logs for a pod
+
+**kubectl logs <pod_id> -c <container_id> #For pods having multiple pods**
 
 **kubectl -n kube-system describe cm logging-elk-filebeat-ds-config** Get Config map for a pod
 
