@@ -42,6 +42,8 @@ Getting Help : kubectl get nodes --help
 
 **kubectl config view** #View the kube config file
 
+**kubectl create secret docker-registry docker-secret --docker-username=username --docker-email=username@email.com  --docker-password=passwd  --docker-server=docker.hub.com** #Create a docker secret
+
 [https://kubernetes.io/docs/reference/kubectl/cheatsheet/](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
 
 [https://k9ss.io/](https://k9ss.io/)
